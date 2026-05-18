@@ -1,0 +1,11 @@
+{
+  "name": "running-dashboard-free",
+  "version": "1.0.0",
+  "description": "A single-page running analytics dashboard with mock data",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js"
+  },
+  "keywords": ["running", "dashboard", "analytics"],
+  "license": "MIT"
+}

@@ -1,0 +1,5 @@
+# /robots.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://stride-analytics.example.com/sitemap.xml
