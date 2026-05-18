@@ -1,0 +1,8 @@
+{
+  "name": "neon-dash",
+  "version": "1.0.0",
+  "description": "A one-button arcade game with neon aesthetics",
+  "scripts": {
+    "dev": "npx serve ."
+  }
+}
