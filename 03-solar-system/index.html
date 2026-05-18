@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solar System</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Star field background -->
+  <div id="stars"></div>
+
+  <!-- Solar system container -->
+  <main id="solar-system">
+    <div id="sun"></div>
+    <div id="planets"></div>
+  </main>
+
+  <!-- Controls: pause/resume and speed slider -->
+  <div id="controls">
+    <button id="pause-btn" aria-label="Pause animation">⏸</button>
+    <div class="speed-control">
+      <label for="speed-slider">Speed</label>
+      <input type="range" id="speed-slider" min="0" max="300" value="100" step="1">
+      <span id="speed-value">1×</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
